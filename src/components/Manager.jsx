@@ -123,7 +123,7 @@ const Manager = () => {
                 <h1 className='text-4xl font-bold text-center'><span className='text-green-500'>&lt;</span>
                     <span>Pass</span>
                     <span className='text-green-500'>OP/&gt;</span></h1>
-                <p className='text-green-900 text-lg text-center'>Your own Password Manager</p>
+                <p className='text-green-900 text-lg text-center'>Your Own Password Manager</p>
 
                 <div className="flex flex-col p-2 gap-4 items-center">
                     <input value={form.site} onChange={handleChange} className='border border-green-500 w-full rounded-xl px-4 py-1' type="text" placeholder='Enter Website Name/URL' name="site" id="site" />

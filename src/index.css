@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@layer components {
+  .mycontainer {
+  @apply max-w-[80%] px-20 py-3 mx-auto;
+  }
+}
